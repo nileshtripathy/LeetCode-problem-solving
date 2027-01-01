@@ -5,20 +5,31 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/1480-running-sum-of-1d-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
