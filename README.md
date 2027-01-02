@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0152-maximum-product-subarray) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/nileshtripathy/LeetCode-problem-solving/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
